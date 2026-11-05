@@ -1,0 +1,11 @@
+{
+    "name": "WinterTD.Game",
+    "rootNamespace": "WinterTD.Game",
+    "references": ["WinterTD.Core", "WinterTD.Net", "UnityEngine.UI"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

@@ -1,0 +1,11 @@
+{
+    "name": "WinterTD.Core",
+    "rootNamespace": "WinterTD.Core",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <RootNamespace>WinterTD.Server</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Unity와 같은 소스를 그대로 컴파일 → 서버도 동일한 시뮬레이션으로 검증 -->
+    <Compile Include="../../Assets/Scripts/Core/**/*.cs" LinkBase="Core" />
+    <Compile Include="../../Assets/Scripts/Net/**/*.cs" LinkBase="Net" />
+  </ItemGroup>
+</Project>

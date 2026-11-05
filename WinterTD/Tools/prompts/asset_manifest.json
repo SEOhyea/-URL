@@ -1,0 +1,525 @@
+{
+  "game": "Winter TD",
+  "assets": [
+    {
+      "key": "bgm_menu",
+      "tool": "ACE-Step",
+      "prompt": "orchestral fantasy, winter, celesta, glockenspiel, strings, choir pads, sleigh bells, cinematic, game soundtrack, high quality, calm, mysterious, music box intro, slow 80 bpm, D minor, loopable",
+      "seconds": 120,
+      "loop": true
+    },
+    {
+      "key": "bgm_prep",
+      "tool": "ACE-Step",
+      "prompt": "orchestral fantasy, winter, celesta, glockenspiel, strings, choir pads, sleigh bells, cinematic, game soundtrack, high quality, light, curious, pizzicato strings, flute melody, building a village in snow, 100 bpm, loopable",
+      "seconds": 90,
+      "loop": true
+    },
+    {
+      "key": "bgm_battle",
+      "tool": "ACE-Step",
+      "prompt": "orchestral fantasy, winter, celesta, glockenspiel, strings, choir pads, sleigh bells, cinematic, game soundtrack, high quality, epic, driving taiko and timpani, staccato strings, brass hits, battle, 140 bpm, loopable",
+      "seconds": 120,
+      "loop": true
+    },
+    {
+      "key": "bgm_final",
+      "tool": "ACE-Step",
+      "prompt": "orchestral fantasy, winter, celesta, glockenspiel, strings, choir pads, sleigh bells, cinematic, game soundtrack, high quality, intense final battle, full choir, fast strings ostinato, heavy percussion, 160 bpm, loopable",
+      "seconds": 120,
+      "loop": true
+    },
+    {
+      "key": "bgm_victory",
+      "tool": "ACE-Step",
+      "prompt": "orchestral fantasy, winter, celesta, glockenspiel, strings, choir pads, sleigh bells, cinematic, game soundtrack, high quality, triumphant fanfare, warm brass, bells, sunrise over snow, short ending",
+      "seconds": 20,
+      "loop": false
+    },
+    {
+      "key": "bgm_defeat",
+      "tool": "ACE-Step",
+      "prompt": "orchestral fantasy, winter, celesta, glockenspiel, strings, choir pads, sleigh bells, cinematic, game soundtrack, high quality, sad, solo piano and cello, snowfall, fading embers, short ending",
+      "seconds": 20,
+      "loop": false
+    },
+    {
+      "key": "sfx_icicle_fire",
+      "tool": "Stable Audio Open",
+      "prompt": "sharp icicle shard whooshing through cold air, short crystalline swish, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.6,
+      "variants": 3
+    },
+    {
+      "key": "sfx_mortar_fire",
+      "tool": "Stable Audio Open",
+      "prompt": "wooden catapult thump launching a heavy snowball, deep thud, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.8,
+      "variants": 1
+    },
+    {
+      "key": "sfx_frost_fire",
+      "tool": "Stable Audio Open",
+      "prompt": "magical frost orb cast, shimmering icy chime with soft whoosh, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.8,
+      "variants": 1
+    },
+    {
+      "key": "sfx_ice_hit",
+      "tool": "Stable Audio Open",
+      "prompt": "small ice shard impact, glassy crack, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.4,
+      "variants": 3
+    },
+    {
+      "key": "sfx_snow_impact",
+      "tool": "Stable Audio Open",
+      "prompt": "heavy snowball splat impact, powdery burst, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.7,
+      "variants": 3
+    },
+    {
+      "key": "sfx_unit_death",
+      "tool": "Stable Audio Open",
+      "prompt": "small creature poof into snow dust, soft puff, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.6,
+      "variants": 3
+    },
+    {
+      "key": "sfx_golem_shatter",
+      "tool": "Stable Audio Open",
+      "prompt": "large ice block shattering into pieces, glass breaking, rumble, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 1.5,
+      "variants": 1
+    },
+    {
+      "key": "sfx_yeti_roar",
+      "tool": "Stable Audio Open",
+      "prompt": "huge yeti monster roar, deep growl, echoing in mountains, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 2.5,
+      "variants": 1
+    },
+    {
+      "key": "sfx_yeti_death",
+      "tool": "Stable Audio Open",
+      "prompt": "giant beast collapse into snow, groan and heavy thud, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 2.0,
+      "variants": 1
+    },
+    {
+      "key": "sfx_build",
+      "tool": "Stable Audio Open",
+      "prompt": "building placement, wood and stone thunk, snow crunch, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.8,
+      "variants": 1
+    },
+    {
+      "key": "sfx_upgrade",
+      "tool": "Stable Audio Open",
+      "prompt": "magical upgrade sparkle, rising icy chime arpeggio, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 1.2,
+      "variants": 1
+    },
+    {
+      "key": "sfx_sell",
+      "tool": "Stable Audio Open",
+      "prompt": "coins dropping into leather pouch, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.8,
+      "variants": 1
+    },
+    {
+      "key": "sfx_coin",
+      "tool": "Stable Audio Open",
+      "prompt": "single small gold coin clink, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.3,
+      "variants": 1
+    },
+    {
+      "key": "sfx_income",
+      "tool": "Stable Audio Open",
+      "prompt": "bag of coins jingle, satisfying reward, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 1.0,
+      "variants": 1
+    },
+    {
+      "key": "sfx_core_hit",
+      "tool": "Stable Audio Open",
+      "prompt": "fire brazier hit and hissing, ember crackle burst, warning, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 1.0,
+      "variants": 1
+    },
+    {
+      "key": "sfx_horn_battle",
+      "tool": "Stable Audio Open",
+      "prompt": "war horn blast in snowy mountains, viking horn, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 2.5,
+      "variants": 1
+    },
+    {
+      "key": "sfx_round_chime",
+      "tool": "Stable Audio Open",
+      "prompt": "soft bell chime, new round start, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 1.5,
+      "variants": 1
+    },
+    {
+      "key": "sfx_ui_tap",
+      "tool": "Stable Audio Open",
+      "prompt": "soft ui button tap, wooden click, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.2,
+      "variants": 1
+    },
+    {
+      "key": "sfx_ui_select",
+      "tool": "Stable Audio Open",
+      "prompt": "ui select, crisp snow crunch click, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.25,
+      "variants": 1
+    },
+    {
+      "key": "sfx_whoosh",
+      "tool": "Stable Audio Open",
+      "prompt": "quick cold wind whoosh transition, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.6,
+      "variants": 1
+    },
+    {
+      "key": "sfx_error",
+      "tool": "Stable Audio Open",
+      "prompt": "ui error buzz, short muted wooden knock twice, clean, isolated, no music, no reverb tail, game sound effect",
+      "seconds": 0.4,
+      "variants": 1
+    },
+    {
+      "key": "vo_match_start",
+      "tool": "Qwen3-TTS",
+      "prompt": "꺼지지 않는 화로를 지켜라. 겨울이 온다!",
+      "voice": "중년 남성 해설자, 낮고 따뜻한 바리톤, 북방 기사단의 노장 같은 위엄, 또렷한 발음, 약간의 숨결, 서사적인 톤",
+      "language": "Korean"
+    },
+    {
+      "key": "vo_battle_start",
+      "tool": "Qwen3-TTS",
+      "prompt": "적이 몰려온다! 방어 태세!",
+      "voice": "중년 남성 해설자, 낮고 따뜻한 바리톤, 북방 기사단의 노장 같은 위엄, 또렷한 발음, 약간의 숨결, 서사적인 톤",
+      "language": "Korean"
+    },
+    {
+      "key": "vo_boss_incoming",
+      "tool": "Qwen3-TTS",
+      "prompt": "땅이 울린다… 설인이 깨어났다!",
+      "voice": "중년 남성 해설자, 낮고 따뜻한 바리톤, 북방 기사단의 노장 같은 위엄, 또렷한 발음, 약간의 숨결, 서사적인 톤",
+      "language": "Korean"
+    },
+    {
+      "key": "vo_core_critical",
+      "tool": "Qwen3-TTS",
+      "prompt": "화로의 불꽃이 꺼져간다!",
+      "voice": "중년 남성 해설자, 낮고 따뜻한 바리톤, 북방 기사단의 노장 같은 위엄, 또렷한 발음, 약간의 숨결, 서사적인 톤",
+      "language": "Korean"
+    },
+    {
+      "key": "vo_player_eliminated",
+      "tool": "Qwen3-TTS",
+      "prompt": "또 하나의 불씨가 꺼졌다.",
+      "voice": "중년 남성 해설자, 낮고 따뜻한 바리톤, 북방 기사단의 노장 같은 위엄, 또렷한 발음, 약간의 숨결, 서사적인 톤",
+      "language": "Korean"
+    },
+    {
+      "key": "vo_victory",
+      "tool": "Qwen3-TTS",
+      "prompt": "마지막 불꽃은 그대의 것이다. 승리!",
+      "voice": "중년 남성 해설자, 낮고 따뜻한 바리톤, 북방 기사단의 노장 같은 위엄, 또렷한 발음, 약간의 숨결, 서사적인 톤",
+      "language": "Korean"
+    },
+    {
+      "key": "vo_defeat",
+      "tool": "Qwen3-TTS",
+      "prompt": "화로가… 식어버렸다.",
+      "voice": "중년 남성 해설자, 낮고 따뜻한 바리톤, 북방 기사단의 노장 같은 위엄, 또렷한 발음, 약간의 숨결, 서사적인 톤",
+      "language": "Korean"
+    },
+    {
+      "key": "intro",
+      "tool": "Wan2.2",
+      "prompt": "Cinematic aerial shot gliding over a frozen kingdom at dusk, snow-covered pine forests, a lone warm brazier fire glowing on a hill, icy towers with glowing blue crystals, purple portal opening in the far mountains with shadowy wraith soldiers marching out, stylized low-poly 3D game art, soft volumetric light, slow camera push-in, portrait 9:16",
+      "shots": 4,
+      "output": "StreamingAssets/Video/intro.mp4",
+      "resolution": "720x1280"
+    },
+    {
+      "key": "victory",
+      "tool": "Wan2.2",
+      "prompt": "A small brazier fire flares into a huge warm flame, snow melts around it, golden sunrise breaks through clouds over icy towers, banners waving, stylized low-poly 3D game art, joyful, slow orbit camera, portrait 9:16",
+      "shots": 1,
+      "output": "StreamingAssets/Video/victory.mp4",
+      "resolution": "720x1280"
+    },
+    {
+      "key": "defeat",
+      "tool": "Wan2.2",
+      "prompt": "A brazier fire flickering and dying out in a blizzard, embers fading, ice crawling over the stone, frost wraiths silhouettes in the snowstorm, stylized low-poly 3D game art, melancholic, slow push-in, portrait 9:16",
+      "shots": 1,
+      "output": "StreamingAssets/Video/defeat.mp4",
+      "resolution": "720x1280"
+    },
+    {
+      "key": "fx_frost_nova",
+      "tool": "Wan2.2 → flipbook",
+      "prompt": "expanding ring of frost magic, icy blue particles, top-down view, pure black background, seamless loop",
+      "shots": 1,
+      "output": "Assets/Art/FX/fx_frost_nova_flipbook.png",
+      "resolution": "512x512"
+    },
+    {
+      "key": "fx_core_hit",
+      "tool": "Wan2.2 → flipbook",
+      "prompt": "burst of fire embers and sparks, orange, top-down view, pure black background",
+      "shots": 1,
+      "output": "Assets/Art/FX/fx_core_hit_flipbook.png",
+      "resolution": "512x512"
+    },
+    {
+      "key": "fx_snow_burst",
+      "tool": "Wan2.2 → flipbook",
+      "prompt": "powdery snow explosion puff, white, top-down view, pure black background",
+      "shots": 1,
+      "output": "Assets/Art/FX/fx_snow_burst_flipbook.png",
+      "resolution": "512x512"
+    },
+    {
+      "key": "icicle_tower_lv1",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_icicle_tower_lv1.fbx"
+    },
+    {
+      "key": "icicle_tower_lv2",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_icicle_tower_lv2.fbx"
+    },
+    {
+      "key": "icicle_tower_lv3",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_icicle_tower_lv3.fbx"
+    },
+    {
+      "key": "snow_mortar_lv1",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_snow_mortar_lv1.fbx"
+    },
+    {
+      "key": "snow_mortar_lv2",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_snow_mortar_lv2.fbx"
+    },
+    {
+      "key": "snow_mortar_lv3",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_snow_mortar_lv3.fbx"
+    },
+    {
+      "key": "frost_spire_lv1",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_frost_spire_lv1.fbx"
+    },
+    {
+      "key": "frost_spire_lv2",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_frost_spire_lv2.fbx"
+    },
+    {
+      "key": "frost_spire_lv3",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_frost_spire_lv3.fbx"
+    },
+    {
+      "key": "barracks_lv1",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_barracks_lv1.fbx"
+    },
+    {
+      "key": "barracks_lv2",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_barracks_lv2.fbx"
+    },
+    {
+      "key": "barracks_lv3",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_barracks_lv3.fbx"
+    },
+    {
+      "key": "sled_lodge_lv1",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_sled_lodge_lv1.fbx"
+    },
+    {
+      "key": "sled_lodge_lv2",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_sled_lodge_lv2.fbx"
+    },
+    {
+      "key": "sled_lodge_lv3",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_sled_lodge_lv3.fbx"
+    },
+    {
+      "key": "golem_forge_lv1",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_golem_forge_lv1.fbx"
+    },
+    {
+      "key": "golem_forge_lv2",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_golem_forge_lv2.fbx"
+    },
+    {
+      "key": "golem_forge_lv3",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_golem_forge_lv3.fbx"
+    },
+    {
+      "key": "crystal_mine_lv1",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_crystal_mine_lv1.fbx"
+    },
+    {
+      "key": "crystal_mine_lv2",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_crystal_mine_lv2.fbx"
+    },
+    {
+      "key": "crystal_mine_lv3",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_crystal_mine_lv3.fbx"
+    },
+    {
+      "key": "snow_guard",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_snow_guard.fbx"
+    },
+    {
+      "key": "sled_scout",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_sled_scout.fbx"
+    },
+    {
+      "key": "ice_golem",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_ice_golem.fbx"
+    },
+    {
+      "key": "frost_wraith",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_frost_wraith.fbx"
+    },
+    {
+      "key": "yeti",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_yeti.fbx"
+    },
+    {
+      "key": "prop_gate",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_prop_gate.fbx"
+    },
+    {
+      "key": "prop_core",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_prop_core.fbx"
+    },
+    {
+      "key": "map_frame",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_map_frame.fbx"
+    },
+    {
+      "key": "tile_snow",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_tile_snow.fbx"
+    },
+    {
+      "key": "tile_path",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_tile_path.fbx"
+    },
+    {
+      "key": "proj_icicle",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_proj_icicle.fbx"
+    },
+    {
+      "key": "proj_snowball",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_proj_snowball.fbx"
+    },
+    {
+      "key": "proj_frost_orb",
+      "tool": "Blender",
+      "prompt": "build_winter_assets.py",
+      "output": "Assets/Art/Models/wtd_proj_frost_orb.fbx"
+    },
+    {
+      "key": "fx_ice_shard",
+      "tool": "Unity Particle System",
+      "prompt": "Assets/Art/FX 에 프리팹으로 제작 (플립북은 Wan2.2 결과 사용 가능)",
+      "output": "Assets/Art/FX/fx_ice_shard.prefab"
+    },
+    {
+      "key": "fx_unit_poof",
+      "tool": "Unity Particle System",
+      "prompt": "Assets/Art/FX 에 프리팹으로 제작 (플립북은 Wan2.2 결과 사용 가능)",
+      "output": "Assets/Art/FX/fx_unit_poof.prefab"
+    },
+    {
+      "key": "fx_golem_shatter",
+      "tool": "Unity Particle System",
+      "prompt": "Assets/Art/FX 에 프리팹으로 제작 (플립북은 Wan2.2 결과 사용 가능)",
+      "output": "Assets/Art/FX/fx_golem_shatter.prefab"
+    },
+    {
+      "key": "fx_build_snow",
+      "tool": "Unity Particle System",
+      "prompt": "Assets/Art/FX 에 프리팹으로 제작 (플립북은 Wan2.2 결과 사용 가능)",
+      "output": "Assets/Art/FX/fx_build_snow.prefab"
+    },
+    {
+      "key": "fx_sell_coins",
+      "tool": "Unity Particle System",
+      "prompt": "Assets/Art/FX 에 프리팹으로 제작 (플립북은 Wan2.2 결과 사용 가능)",
+      "output": "Assets/Art/FX/fx_sell_coins.prefab"
+    }
+  ]
+}

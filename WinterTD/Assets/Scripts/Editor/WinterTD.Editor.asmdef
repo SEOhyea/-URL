@@ -1,0 +1,11 @@
+{
+    "name": "WinterTD.Editor",
+    "rootNamespace": "WinterTD.EditorTools",
+    "references": ["WinterTD.Core", "WinterTD.Net", "WinterTD.Game"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}
