@@ -6,6 +6,7 @@ for d in range(1, calendar.monthrange(Y, M)[1] + 1):
     notes[d] = []
     if wd == 0: notes[d].append(("안방 화장실 청소", "mon"))
     if wd == 1: notes[d].append(("거실 화장실 청소", "tue"))
+    if wd == 2: notes[d].append(("강인이 반찬·국 만들기", "wed"))
 cal = calendar.Calendar(firstweekday=6)
 weeks = cal.monthdayscalendar(Y, M)
 cells = ""
@@ -39,9 +40,10 @@ h1 span{{color:#8a93a3;font-size:30px;margin-right:14px;letter-spacing:0}}
 .empty{{background:#f6f7f9}}
 .d{{font-size:26px;font-weight:bold;margin-bottom:12px}}
 .sun{{color:#d6453d}}.sat{{color:#2f6fd6}}
-.tag{{margin-bottom:6px;font-size:16.5px;word-break:keep-all;white-space:nowrap;padding:7px 8px;overflow:hidden;border-radius:7px;line-height:1.25}}
+.tag{{margin-bottom:6px;font-size:16.5px;word-break:keep-all;padding:7px 8px;overflow:hidden;border-radius:7px;line-height:1.25}}
 .mon{{background:#e6f1fb;color:#1c5a96;border-left:5px solid #3b8be0}}
 .din{{background:#fdecf1;color:#9b2350;border-left:5px solid #e0507f}}
+.wed{{background:#fdf0e3;color:#8f4a0c;border-left:5px solid #e8892b}}
 .tue{{background:#e7f6ee;color:#1d6b45;border-left:5px solid #34a86a}}
 .daily{{background:#fff7e0;padding:14px 18px}}
 .dt{{font-size:20px;font-weight:bold;color:#8a5a00;margin-bottom:8px}}
@@ -51,7 +53,7 @@ h1 span{{color:#8a93a3;font-size:30px;margin-right:14px;letter-spacing:0}}
 .foot{{margin-top:22px;font-size:20px;color:#6b7383}}
 </style></head><body>
 <div class="top"><h1><span>{Y}</span>{M}월 집안일 달력</h1>
-<div class="legend"><div><i style="background:#3b8be0"></i>매주 월 · 안방 화장실</div><div><i style="background:#34a86a"></i>매주 화 · 거실 화장실</div></div></div>
+<div class="legend"><div><i style="background:#3b8be0"></i>매주 월 · 안방 화장실</div><div><i style="background:#34a86a"></i>매주 화 · 거실 화장실</div><div><i style="background:#e8892b"></i>매주 수 · 강인이 반찬·국</div></div></div>
 <div class="grid">{heads}{cells}</div>
 <div class="foot">빈 칸에 할 일을 적어 쓰세요.</div>
 </body></html>"""
