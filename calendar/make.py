@@ -8,8 +8,14 @@ for d in range(1, calendar.monthrange(Y, M)[1] + 1):
 cal = calendar.Calendar(firstweekday=6)
 weeks = cal.monthdayscalendar(Y, M)
 cells = ""
-for w in weeks:
+daily = ["거실 청소", "설거지", "빨래 돌리기", "택배 까기"]
+trail = len(weeks[-1]) - len([d for d in weeks[-1] if d]) if weeks[-1][-1] == 0 else 0
+for wi, w in enumerate(weeks):
     for i, d in enumerate(w):
+        if wi == len(weeks) - 1 and trail and i == 7 - trail:
+            items = "".join(f"<li>{t}</li>" for t in daily)
+            cells += f'<div class="c daily" style="grid-column:span {trail}"><div class="dt">매일 할 일</div><ul>{items}</ul></div>'
+            break
         cls = "sun" if i == 0 else "sat" if i == 6 else ""
         if d == 0:
             cells += '<div class="c empty"></div>'; continue
@@ -35,6 +41,11 @@ h1 span{{color:#8a93a3;font-size:30px;margin-right:14px;letter-spacing:0}}
 .tag{{font-size:18px;word-break:keep-all;white-space:nowrap;padding:8px 9px;border-radius:7px;line-height:1.25}}
 .mon{{background:#e6f1fb;color:#1c5a96;border-left:5px solid #3b8be0}}
 .tue{{background:#e7f6ee;color:#1d6b45;border-left:5px solid #34a86a}}
+.daily{{background:#fff7e0;padding:14px 18px}}
+.dt{{font-size:20px;font-weight:bold;color:#8a5a00;margin-bottom:8px}}
+.daily ul{{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}}
+.daily li{{font-size:19px;color:#3d2f10;white-space:nowrap}}
+.daily li:before{{content:"";display:inline-block;width:15px;height:15px;border:2px solid #c48a12;border-radius:4px;margin-right:9px;vertical-align:-2px}}
 .foot{{margin-top:22px;font-size:20px;color:#6b7383}}
 </style></head><body>
 <div class="top"><h1><span>{Y}</span>{M}월 집안일 달력</h1>
