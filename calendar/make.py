@@ -6,7 +6,6 @@ for d in range(1, calendar.monthrange(Y, M)[1] + 1):
     notes[d] = []
     if wd == 0: notes[d].append(("안방 화장실 청소", "mon"))
     if wd == 1: notes[d].append(("거실 화장실 청소", "tue"))
-    if (d - 1) % 3 == 0: notes[d].append(("와이프 저녁 차리기", "din"))
 cal = calendar.Calendar(firstweekday=6)
 weeks = cal.monthdayscalendar(Y, M)
 cells = ""
@@ -52,7 +51,7 @@ h1 span{{color:#8a93a3;font-size:30px;margin-right:14px;letter-spacing:0}}
 .foot{{margin-top:22px;font-size:20px;color:#6b7383}}
 </style></head><body>
 <div class="top"><h1><span>{Y}</span>{M}월 집안일 달력</h1>
-<div class="legend"><div><i style="background:#3b8be0"></i>매주 월 · 안방 화장실</div><div><i style="background:#34a86a"></i>매주 화 · 거실 화장실</div><div><i style="background:#e0507f"></i>3일마다 · 와이프 저녁</div></div></div>
+<div class="legend"><div><i style="background:#3b8be0"></i>매주 월 · 안방 화장실</div><div><i style="background:#34a86a"></i>매주 화 · 거실 화장실</div></div></div>
 <div class="grid">{heads}{cells}</div>
 <div class="foot">빈 칸에 할 일을 적어 쓰세요.</div>
 </body></html>"""
