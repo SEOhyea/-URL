@@ -1,0 +1,45 @@
+import calendar
+Y, M = 2026, 12
+notes = {}
+for d in range(1, calendar.monthrange(Y, M)[1] + 1):
+    wd = calendar.weekday(Y, M, d)  # Mon=0
+    if wd == 0: notes[d] = ("안방 화장실 청소", "mon")
+    if wd == 1: notes[d] = ("거실 화장실 청소", "tue")
+cal = calendar.Calendar(firstweekday=6)
+weeks = cal.monthdayscalendar(Y, M)
+cells = ""
+for w in weeks:
+    for i, d in enumerate(w):
+        cls = "sun" if i == 0 else "sat" if i == 6 else ""
+        if d == 0:
+            cells += '<div class="c empty"></div>'; continue
+        n = notes.get(d)
+        tag = f'<div class="tag {n[1]}">{n[0]}</div>' if n else ""
+        cells += f'<div class="c"><div class="d {cls}">{d}</div>{tag}</div>'
+heads = "".join(f'<div class="h {c}">{t}</div>' for t, c in zip("일월화수목금토", ["sun","","","","","","sat"]))
+html = f"""<html><head><meta charset="utf-8"><style>
+*{{box-sizing:border-box;margin:0}}
+body{{font-family:'WenQuanYi Zen Hei',sans-serif;background:#fff;color:#1d2330;width:1400px;padding:56px 60px}}
+.top{{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:28px}}
+h1{{font-size:56px;letter-spacing:-1px;line-height:1}}
+h1 span{{color:#8a93a3;font-size:30px;margin-right:14px;letter-spacing:0}}
+.legend{{display:flex;gap:18px;font-size:20px;color:#4a5262}}
+.legend i{{display:inline-block;width:16px;height:16px;border-radius:4px;margin-right:8px;vertical-align:-2px}}
+.grid{{display:grid;grid-template-columns:repeat(7,1fr);border-top:3px solid #1d2330}}
+.h{{text-align:center;font-size:22px;font-weight:bold;padding:14px 0;border-bottom:1px solid #d5d9e0}}
+.c{{height:150px;border-right:1px solid #e3e6eb;border-bottom:1px solid #e3e6eb;padding:12px 12px}}
+.c:nth-child(7n+1){{border-left:1px solid #e3e6eb}}
+.empty{{background:#f6f7f9}}
+.d{{font-size:26px;font-weight:bold;margin-bottom:12px}}
+.sun{{color:#d6453d}}.sat{{color:#2f6fd6}}
+.tag{{font-size:18px;word-break:keep-all;white-space:nowrap;padding:8px 9px;border-radius:7px;line-height:1.25}}
+.mon{{background:#e6f1fb;color:#1c5a96;border-left:5px solid #3b8be0}}
+.tue{{background:#e7f6ee;color:#1d6b45;border-left:5px solid #34a86a}}
+.foot{{margin-top:22px;font-size:20px;color:#6b7383}}
+</style></head><body>
+<div class="top"><h1><span>{Y}</span>{M}월 집안일 달력</h1>
+<div class="legend"><div><i style="background:#3b8be0"></i>매주 월 · 안방 화장실</div><div><i style="background:#34a86a"></i>매주 화 · 거실 화장실</div></div></div>
+<div class="grid">{heads}{cells}</div>
+<div class="foot">빈 칸에 할 일을 적어 쓰세요.</div>
+</body></html>"""
+open("calendar.html","w").write(html)
